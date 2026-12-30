@@ -1,0 +1,32 @@
+{
+  "name": "speedboat-graphics-evolution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evolution of Video Game Graphics — Speedboat Edition (16:9, 1920x1080, 30fps, 24s, silent)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "still": "node scripts/still.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.3",
+    "@remotion/cli": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/three": "0.187.0",
+    "pngjs": "7.0.0",
+    "sharp": "0.35.6",
+    "typescript": "5.9.3"
+  }
+}
